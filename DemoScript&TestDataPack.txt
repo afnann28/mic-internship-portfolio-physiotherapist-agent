@@ -1,0 +1,15 @@
+# VOICEFLOW PHYSIOTHERAPIST AGENT - 15 MINUTE REPRODUCTION
+## EduTech Consulting Micro-Internship Demo 
+
+### TIMER BREAKDOWN (Total: 18 minutes)
+1. Access agent: 2 min  
+2. Test Scenarios A2-A4: 10 min  
+ 
+4. Review results: 3 min  
+
+---
+
+### STEP 1: ACCESS AGENT (2 MIN)
+1. We will share our voiceflow dashboard by sending invites to your email just like google docs and slides. On our dashboard you will be able to see all our workflows.
+2. Phone test: Dial [YOUR_PHONE_NUMBER] *(Retell integration)*
+3. Chat opens → "Hi, I'm the Physio Assistant. How can I help book your appointment?"
